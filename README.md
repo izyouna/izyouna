@@ -1,7 +1,13 @@
 <div align="center">
   <img src="./assets/looking-for-internship.gif" alt="Looking for Internship" width="320" />
   <br /><br />
-  <a href="https://drive.google.com/file/d/1QZCijmx-vAnhVfxSuKuAWwSsx2UBFj2j/view?usp=drive_link">CV</a> •
-  <a href="https://github.com/izyouna">GitHub</a> •
-  <a href="mailto:chakrit4100@gmail.com">Email</a>
+  <a href="https://drive.google.com/file/d/1QZCijmx-vAnhVfxSuKuAWwSsx2UBFj2j/view?usp=drive_link">
+    <img src="https://img.shields.io/badge/CV-2563EB?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV" />
+  </a>
+  <a href="https://github.com/izyouna">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:chakrit4100@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </div>
