@@ -1,16 +1,7 @@
 <div align="center">
   <h1>Chakrit Pukmee</h1>
-  <p>Computer Science student at Khon Kaen University building web, mobile, and native macOS apps.</p>
+  <p>Computer Science 3rd Year Student at Khon Kaen University Indie Developer & Freelance</p>
 </div>
-
----
-
-### Builder · BringNode
-
-Native macOS Dynamic Island & AI Agent Utility — `Swift` `SwiftUI` `Next.js` `Cloudflare`
-
-<a href="https://bringnode.com"><img src="https://img.shields.io/badge/Website-bringnode.com-0EA5E9?style=flat-square&logo=safari&logoColor=white&labelColor=0369A1" alt="bringnode.com" /></a>
-<a href="https://github.com/izyouna/BringNode.update"><img src="https://img.shields.io/badge/GitHub-BringNode.update-EA580C?style=flat-square&logo=github&logoColor=white&labelColor=7C2D12" alt="BringNode.update" /></a>
 
 ---
 
