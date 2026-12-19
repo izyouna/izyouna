@@ -7,22 +7,31 @@
   </p>
 </div>
 
+<br />
+
 <table width="100%">
   <tr>
-    <th width="50%" align="left">Education</th>
-    <th width="50%" align="left">Builder · BringNode</th>
+    <th align="left">Education</th>
   </tr>
   <tr>
-    <td valign="top">
+    <td>
       <b>Khon Kaen University</b> <sub>(2024 – Present)</sub><br />
-      B.Sc. Computer Science, College of Computing (3rd Year)<br />
-      GPAX <code>3.40</code> · Latest Term <code>3.84</code>
+      B.Sc. Computer Science, College of Computing (3rd Year) · GPAX <code>3.40</code> · Latest Term <code>3.84</code>
       <br /><br />
       <b>Loei Pittayakom School</b> <sub>(Graduated 2024)</sub><br />
       SMTE Program · GPAX <code>3.93</code>
     </td>
-    <td valign="top">
-      <b>BringNode</b><br />
+  </tr>
+</table>
+
+<br />
+
+<table width="100%">
+  <tr>
+    <th align="left">Builder · BringNode</th>
+  </tr>
+  <tr>
+    <td>
       Native macOS Dynamic Island &amp; AI Agent Utility<br />
       <code>Swift</code> <code>SwiftUI</code> <code>Next.js</code> <code>Cloudflare</code>
       <br /><br />
