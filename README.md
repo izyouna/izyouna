@@ -11,15 +11,6 @@
 
 ---
 
-### Education
-
-- **Khon Kaen University** (2024 – Present)
-  B.Sc. in Computer Science, College of Computing (3rd Year) · GPAX `3.40` (Latest Term GPA `3.84`)
-- **Loei Pittayakom School** (Graduated 2024)
-  SMTE Program · GPAX `3.93`
-
-<br />
-
 <div align="center">
   <img src="./assets/looking-for-internship.gif" alt="Looking for Internship" width="320" />
   <br /><br />
