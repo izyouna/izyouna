@@ -1,9 +1,9 @@
 <div align="center">
   <p>
-    <strong>Software Engineer / Full-Stack Intern</strong> · Available April 19 – June 11, 2027 (Flexible)
+    <strong>Looking for Software Engineer / Full-Stack Intern</strong> · Available April 19 – June 11, 2027 (Flexible)
   </p>
   <p>
-    <strong>Builder:</strong> BringNode —
+    <strong>Indie Developer:</strong> BringNode —
     <a href="https://bringnode.com">bringnode.com</a> ·
     <a href="https://github.com/izyouna/BringNode.update">GitHub (Updates)</a>
   </p>
