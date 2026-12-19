@@ -1,11 +1,11 @@
-<div align="center">
+<div align="Left">
   <h1>Chakrit Pukmee</h1>
   <p>Computer Science 3rd Year Student at Khon Kaen University Indie Developer & Freelance</p>
 </div>
 
 ---
 
-<div align="center">
+<div align="Left">
   <img src="./assets/looking-for-internship.gif" alt="Looking for Internship" width="300" />
   <br /><br />
     <p>
