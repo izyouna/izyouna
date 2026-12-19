@@ -1,5 +1,4 @@
 <div align="center">
-  <h1>Chakrit Pukmee</h1>
   <p>
     <strong>Software Engineer / Full-Stack Intern</strong> · Available April 19 – June 11, 2027 (Flexible)
   </p>
@@ -15,7 +14,7 @@
 ### Education
 
 - **Khon Kaen University** (2024 – Present)
-  B.Sc. in Computer Science, College of Computing (3rd Year) · GPAX `3.40` (Latest Term `3.84`)
+  B.Sc. in Computer Science, College of Computing (3rd Year) · GPAX `3.40` (Latest Term GPA `3.84`)
 - **Loei Pittayakom School** (Graduated 2024)
   SMTE Program · GPAX `3.93`
 
