@@ -7,41 +7,23 @@
   </p>
 </div>
 
-<br />
+---
 
-<table width="100%">
-  <tr>
-    <th align="left">Education</th>
-  </tr>
-  <tr>
-    <td>
-      <b>Khon Kaen University</b> <sub>(2024 – Present)</sub><br />
-      B.Sc. Computer Science, College of Computing (3rd Year) · GPAX <code>3.40</code> · Latest Term <code>3.84</code>
-      <br /><br />
-      <b>Loei Pittayakom School</b> <sub>(Graduated 2024)</sub><br />
-      SMTE Program · GPAX <code>3.93</code>
-    </td>
-  </tr>
-</table>
+### Education
 
-<br />
+- **Khon Kaen University** · `2024 – Present`
+  B.Sc. Computer Science, College of Computing (3rd Year) — GPAX `3.40`, Latest Term `3.84`
+- **Loei Pittayakom School** · `Graduated 2024`
+  SMTE Program — GPAX `3.93`
 
-<table width="100%">
-  <tr>
-    <th align="left">Builder · BringNode</th>
-  </tr>
-  <tr>
-    <td>
-      Native macOS Dynamic Island &amp; AI Agent Utility<br />
-      <code>Swift</code> <code>SwiftUI</code> <code>Next.js</code> <code>Cloudflare</code>
-      <br /><br />
-      <a href="https://bringnode.com"><img src="https://img.shields.io/badge/Website-bringnode.com-111827?style=flat-square&logo=safari&logoColor=white" alt="bringnode.com" /></a>
-      <a href="https://github.com/izyouna/BringNode.update"><img src="https://img.shields.io/badge/GitHub-BringNode.update-181717?style=flat-square&logo=github&logoColor=white" alt="BringNode.update" /></a>
-    </td>
-  </tr>
-</table>
+### Builder · BringNode
 
-<br />
+Native macOS Dynamic Island & AI Agent Utility — `Swift` `SwiftUI` `Next.js` `Cloudflare`
+
+<a href="https://bringnode.com"><img src="https://img.shields.io/badge/Website-bringnode.com-111827?style=flat-square&logo=safari&logoColor=white" alt="bringnode.com" /></a>
+<a href="https://github.com/izyouna/BringNode.update"><img src="https://img.shields.io/badge/GitHub-BringNode.update-181717?style=flat-square&logo=github&logoColor=white" alt="BringNode.update" /></a>
+
+---
 
 <div align="center">
   <img src="./assets/looking-for-internship.gif" alt="Looking for Internship" width="300" />
